@@ -7,6 +7,15 @@
 
 VSCodeについても触れています
 
+## VSCodeとgitの必須設定
+この設定はしといたほうが絶対いいです  
+[ここ](./03.vscode_connect/#_3)で確認  
+
+## .gitignoreについて
+.gitignoreという、アップロードしないファイルを決める設定について解説  
+Unityのデータを上げるときは絶対見て！  
+[ここ](./ex.gitignore.md)で確認  
+
 ## さっそく触ってみよう！
 
 ![image](./img/undraw_typing-code_6t2b.png){ width="180" align=right }
